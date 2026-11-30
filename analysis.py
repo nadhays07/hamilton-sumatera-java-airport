@@ -1,9 +1,4 @@
-"""Run the mathematics on one graph and hand back the results as one object.
 
-This file has no formulas of its own. It calls hamilton.py (search and conditions)
-and routes.py (weights), and packs what they return so the rest of the program does
-not need to know how it was computed.
-"""
 from dataclasses import dataclass
 
 import networkx as nx
