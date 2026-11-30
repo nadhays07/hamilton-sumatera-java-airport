@@ -1,0 +1,14 @@
+PROSEDUR CariLintasanHamilton(G)
+  hasil ← himpunan kosong
+  untuk setiap simpul s ∈ V (urut kode) lakukan
+      Telusuri([s], {s})
+  kembalikan hasil
+
+PROSEDUR Telusuri(P, T)            
+  jika |P| = n maka
+      jika awal(P) < akhir(P) maka tambahkan P ke hasil
+      kembali
+  untuk setiap tetangga v dari akhir(P) dengan v ∉ T lakukan
+      tambahkan v ke P dan T
+      Telusuri(P, T)
+      hapus v dari P dan T         // runut-balik
